@@ -1,0 +1,1 @@
+{"version":3,"file":"say-hello.test.js","sourceRoot":"","sources":["../../tests/say-hello.test.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,QAAQ,EAAE,MAAM,kBAAkB,CAAC;AAE5C,QAAQ,CAAC,UAAU,EAAE;IACjB,EAAE,CAAC,4BAA4B,EAAE;QAC7B,MAAM,CAAC,QAAQ,CAAC,QAAQ,CAAC,CAAC,CAAC,IAAI,CAAC,cAAc,CAAC,CAAA;IACnD,CAAC,CAAC,CAAA;AACN,CAAC,CAAC,CAAA"}
